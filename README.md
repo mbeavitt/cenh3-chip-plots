@@ -32,4 +32,6 @@ Public Heinz 1706 tomato CENH3 ChIP-seq from Shi et al. 2026 (*Nature Genetics*,
 ./run.sh M82_T2T_plus_organelle.fa.gz SRR32058434 SRR32058433 16
 ```
 
+![CENH3 IP / input along each M82 chromosome](docs/example_M82_Heinz1706.png)
+
 Heinz 1706 and M82 are different cultivars, so this shows where Heinz centromeres fall on M82 sequence, not necessarily M82's own centromeres.
