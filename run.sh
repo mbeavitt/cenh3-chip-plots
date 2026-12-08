@@ -1,5 +1,5 @@
 #!/bin/bash
-# Align a paired-end CENH3 ChIP-seq run and its input from NCBI SRA to a reference, and make bigwig tracks.
+# Align a paired-end CENH3 (CENP-A) ChIP-seq run and its input from NCBI SRA to any reference genome, make bigwig tracks and plot them.
 #
 # usage: ./run.sh <reference.fa[.gz]> <IP SRR> <input SRR> [threads]
 # e.g.   ./run.sh M82_T2T_plus_organelle.fa.gz SRR32058434 SRR32058433 16
