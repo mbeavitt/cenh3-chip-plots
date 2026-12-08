@@ -1,0 +1,14 @@
+name: cenh3-chip
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - sra-tools=3.4.1
+  - fastp=1.4.0
+  - minibwa=0.3
+  - samtools=1.24
+  - deeptools=3.5.6
+  - pybigwig
+  - numpy
+  - matplotlib
